@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<entity-mappings
+        xmlns="http://www.hibernate.org/xsd/orm/mapping"
+        version="7.0">
+    <entity class="tobyspring.tobyspring6.order.Order" name="Order" access="FIELD">
+        <table name="orders"/>
+        <attributes>
+            <id name="id">
+                <generated-value strategy="AUTO"/>
+            </id>
+            <basic name="no">
+                <column name="no" length="255"/>
+            </basic>
+            <basic name="total">
+                <column name="total" column-definition="number(38,2)"/>
+            </basic>
+        </attributes>
+    </entity>
+</entity-mappings>
